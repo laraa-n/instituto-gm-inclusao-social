@@ -1,0 +1,137 @@
+SITE DO INSTITUTO G&M — MENTE EM MOVIMENTO
+
+COMO ABRIR
+Extraia o ZIP e abra index.html no navegador. A página de doação é doar.html.
+Mantenha todos os arquivos e a pasta imagens juntos, na mesma pasta.
+
+INDEPENDÊNCIA
+Site estático, sem instalação, assinatura, banco de dados, bibliotecas externas
+ou dependência de Codex/ChatGPT. Fontes e ilustrações funcionam localmente.
+WhatsApp, Instagram e transferências Pix precisam de conexão à internet.
+Os arquivos podem ser transferidos para outra hospedagem estática.
+
+COMO ATUALIZAR O SITE ATUAL NO NETLIFY
+1. A pessoa responsável acessa a conta que administra institutogem.netlify.app.
+2. Abre o projeto existente e a área Deploys.
+3. Envia a pasta extraída contendo index.html e os demais arquivos.
+4. Confere a home, o menu no celular, doar.html e os links de WhatsApp.
+Não é necessário comprar domínio: pode manter o endereço netlify.app.
+Não criamos assinatura nem alteramos o site atual nesta entrega.
+O plano gratuito da hospedagem tem limites e suas regras podem mudar.
+Mantenha uma cópia do ZIP para facilitar a troca de provedor, se necessário.
+
+O QUE FUNCIONA
+- Navegação e menu para celular.
+- Página de doação com valores sugeridos e chave Pix para copiar.
+- Guia automático de perguntas frequentes e link para atendimento no WhatsApp.
+- Formulário que prepara uma mensagem para o visitante abrir no WhatsApp.
+  O visitante confirma o envio no WhatsApp; nada é enviado automaticamente.
+- Nenhum dado de formulário é armazenado pelo site.
+
+DOAÇÕES
+O site não processa pagamentos nem cobra mensalidades. A transferência ocorre
+no aplicativo bancário do doador. Os valores são sugestões: não geram um Pix
+com valor preenchido nem uma assinatura recorrente.
+Chave Pix CNPJ atualizada conforme informado pela equipe: 69808774000140.
+WhatsApp publicado no site fornecido: +55 11 98651-5881 (Vanessa).
+Antes de divulgar esta versão, a equipe deve conferir esses dados e o recebedor.
+
+CONTEÚDO E EDIÇÃO
+O site atual foi a referência para nome, história, público, atividades,
+telefone e informações de doação: https://institutogem.netlify.app/
+Instagram informado: https://www.instagram.com/institutogminclusao/
+Missão, visão, valores e objetivos foram atualizados conforme a foto enviada pela equipe. Não foram inventados parceiros, depoimentos ou números.
+Não foram incluídos endereço, e-mail, fotos e logotipo porque não foram obtidos.
+A ilustração em CSS é decorativa, não representa pessoas atendidas.
+
+Edite os textos nas páginas HTML com um editor de texto.
+As páginas são index.html, doar.html, familias.html, atividades.html,
+colaboradores.html e parceiros.html. Todas têm links para voltar ao início.
+Cadastre endereço, Pix e beneficiário em dados.js. Esse arquivo também tem
+listas com exemplos para incluir direção, funcionários, voluntários, parceiros,
+atividades realizadas e fotos dos ambientes. Use apenas dados confirmados
+e fotos cuja divulgação tenha sido autorizada.
+Edite cores e aparência em style.css. Interações e telefone do formulário
+ficam em app.js. Ao mudar o WhatsApp, revise as páginas HTML e app.js.
+O CNPJ institucional permanece no rodapé e não é usado como chave Pix.
+
+VERIFICAÇÃO
+A sintaxe de app.js foi conferida. A revisão visual em navegador ainda precisa
+ser feita pela equipe antes de substituir o site existente.
+
+Atualização da equipe: Vanessa foi identificada como fundadora na mensagem
+que acompanhou sua foto. Retrato incluído na página de colaboradores.
+
+
+==================================================================
+NOVIDADES DA VERSÃO 18 — FOCO NAS FAMÍLIAS QUE PRECISAM DE AJUDA
+==================================================================
+
+NOVA PÁGINA: familias.html ("Para famílias")
+- Como funciona o atendimento (3 passos) e um quadro "O que você precisa saber"
+  (custo, público, idade, vagas, profissionais, horários, o que levar, endereço).
+- Pré-inscrição: perguntas simples que montam uma mensagem pronta para o
+  WhatsApp da Vanessa. Nada é salvo no site. A página pede para a família NÃO
+  escrever nome completo da criança, documentos ou laudo (dados de saúde).
+- "Suspeita de autismo? Por onde começar": sinais de atenção e passo a passo
+  (UBS → avaliação especializada → contato com o Instituto).
+- Direitos da família: Lei Berenice Piana, CIPTEA, escola, BPC/LOAS,
+  prioridade e meia-entrada, Defensoria Pública (com links oficiais).
+- "Prepare a visita": história ilustrada com fotos do espaço para ler com a
+  criança antes da primeira visita. Tem botão para imprimir só a história.
+- Dúvidas das famílias, área "Cuidar de quem cuida" (com o CVV, 188) e uma
+  seção de depoimentos que só aparece quando houver depoimentos em dados.js.
+
+EM TODAS AS PÁGINAS
+- Botão laranja "Preciso de ajuda" no menu, antes do "Quero doar".
+- Barra do topo com "Modo calmo" (menos cores, sem enfeites e sem movimento)
+  e "Letra maior". A escolha fica lembrada no navegador da pessoa.
+- Chat com perguntas de famílias (atendimento, laudo, custo, idade).
+- No celular, o botão do chat virou um ícone redondo, que cobre menos a tela.
+
+PÁGINA INICIAL
+- Botões principais: "Busco atendimento para meu filho(a)" e "Quero ajudar o
+  Instituto". Faixa "Para famílias" logo abaixo do destaque.
+- Texto e descrição para o Google citam autismo (TEA) e Taboão da Serra, o que
+  ajuda famílias a encontrarem o site em buscas.
+- Formulário de contato com a opção "Busco atendimento para meu filho(a)".
+- Corrigido o texto "os nomes da equipe serão incluídos após confirmação".
+
+FOTOS MAIS LEVES
+- As fotos foram convertidas para JPG e reduzidas: a pasta imagens caiu de
+  cerca de 11 MB para cerca de 1 MB. As originais continuam no ZIP da v17.
+- Ao adicionar fotos novas, prefira JPG com até 1200 px de largura.
+
+COMO PREENCHER AS INFORMAÇÕES DAS FAMÍLIAS
+Abra dados.js e preencha o bloco "familias" (idades, vagas, profissionais,
+horários, documentos). Enquanto um campo estiver vazio (""), a página mostra
+um texto padrão que manda a família perguntar à equipe.
+Depoimentos: preencha a lista "depoimentos" SOMENTE com autorização por escrito.
+O número de WhatsApp da pré-inscrição fica em "whatsapp" no dados.js.
+
+A EQUIPE PRECISA CONFERIR ANTES DE PUBLICAR
+1. Sinais de atenção do autismo (seção "Suspeita de autismo?"): peçam para as
+   psicólogas revisarem o texto.
+2. Direitos: textos gerais, com links oficiais conferidos em novembro de 2026.
+   Confirmem como pedir a CIPTEA em Taboão da Serra para deixar o caminho exato.
+3. Passos do atendimento, respostas do chat e "Dúvidas das famílias": confiram
+   se descrevem como o Instituto realmente trabalha (laudo, fila, outra cidade,
+   participação dos pais).
+4. Frase "Todas as famílias são bem-vindas, de qualquer crença, origem ou
+   formato de família": confirmem que a direção concorda.
+5. Continua pendente da v17: o CNPJ do rodapé (63.496.391/0001-05) é diferente
+   da chave Pix (69.808.774/0001-40). Confirmem quem recebe o Pix, preencham
+   "beneficiario" no dados.js e, se o Pix for de outra entidade (por exemplo,
+   a Clínica), expliquem isso na página de doação.
+
+==================================================================
+NOVIDADES DA VERSÃO 19 — IDENTIDADE VISUAL COLORIDA E INCLUSIVA
+==================================================================
+- Símbolos vetoriais coloridos de peças, coração, laço e infinito adicionados
+  como elementos decorativos nas páginas.
+- Coração colorido incluído no destaque da página inicial.
+- Faixa de mensagens com cores suaves para reforçar acolhimento e inclusão.
+- Elementos decorativos responsivos, com menor intensidade em telas pequenas.
+- O modo calmo continua ocultando os enfeites e reduzindo estímulos visuais.
+- Os símbolos foram desenhados em SVG próprio, sem utilizar a imagem de
+  referência com marca d'água.
